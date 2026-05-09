@@ -1,0 +1,6 @@
+{
+  "name": "Offline AI Assistant",
+  "description": "Interactive dashboard for controlling local AI assistant features, plugins, and settings with edge-panel navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
